@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Travel Blue · Suivi des factures</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="assets/symbole-navy.png">
+<link rel="stylesheet" href="assets/style.css?v=1">
+</head>
+<body>
+<aside class="side">
+  <a class="brand" href="#ensemble"><img src="assets/logo-blanc.png" alt="Travel Blue"></a>
+  <nav class="nav" id="nav">
+    <a data-v="ensemble" href="#ensemble"><svg viewBox="0 0 24 24"><path d="M3 13h8V3H3zm10 8h8V11h-8zM3 21h8v-6H3zm10-18v6h8V3z"/></svg><span>Vue d'ensemble</span></a>
+    <a data-v="clients" href="#clients"><svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6zM14 3v5h5M9 12h8M9 16h8"/></svg><span>Factures clients</span></a>
+    <a data-v="fournisseurs" href="#fournisseurs"><svg viewBox="0 0 24 24"><path d="M3 21V9l6-4v4l6-4v4l6-4v16zM7 17h2M11 17h2M15 17h2"/></svg><span>Fournisseurs</span></a>
+    <a data-v="marges" href="#marges"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Marge par dossier</span></a>
+    <a data-v="dossier" href="#dossier"><svg viewBox="0 0 24 24"><path d="M2 16l20-9-6 13-3-5zM13 15l-2 5"/></svg><span>Mission Paris · A. Touré</span></a>
+  </nav>
+  <div class="side-foot">
+    <a class="sheet" id="sheet-link" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4 3h16v18H4zM4 9h16M4 15h16M10 3v18"/></svg><span>Ouvrir le classeur détaillé</span></a>
+    <p id="arrete-side"></p>
+  </div>
+</aside>
+
+<main class="main">
+  <header class="top">
+    <div class="top-row">
+      <img class="m-logo" src="assets/logo-navy.png" alt="Travel Blue">
+      <div class="ttl"><h1 id="v-title">Vue d'ensemble</h1><p id="v-sub"></p></div>
+      <a class="btn ghost hide-m" id="sheet-top" target="_blank" rel="noopener">Classeur détaillé ↗</a>
+    </div>
+    <nav class="tabs" id="tabs"></nav>
+    <div class="filters">
+      <label><span>Entreprise cliente</span><select id="f-client"></select></label>
+      <label><span>Mois</span><select id="f-mois"></select></label>
+      <label><span>Statut</span><select id="f-statut"></select></label>
+      <button class="reset" id="f-reset" type="button">Effacer</button>
+    </div>
+  </header>
+
+  <section class="view" id="v-ensemble"></section>
+  <section class="view" id="v-clients"></section>
+  <section class="view" id="v-fournisseurs"></section>
+  <section class="view" id="v-marges"></section>
+  <section class="view" id="v-dossier"></section>
+
+  <footer class="foot">
+    <span>Travel Blue · voyages d'affaires, séminaires et incentive · Abidjan</span>
+    <span id="foot-id"></span>
+  </footer>
+</main>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="dr-head"><div id="dr-t"></div><button id="dr-x" type="button" aria-label="Fermer">×</button></div>
+  <div class="dr-body" id="dr-b"></div>
+</aside>
+<div class="toast" id="toast"></div>
+
+<script src="assets/chart.umd.min.js"></script>
+<script src="assets/data.js?v=1"></script>
+<script src="assets/app.js?v=1"></script>
+</body>
+</html>
